@@ -1,0 +1,6 @@
+{
+  "name": "تک‌سایز | کشف و شکار کالاهای تک‌سایز",
+  "description": "پلتفرم کشف، مجله و گاوصندوق مد و پوشاک تک‌سایز — جایی که هر کالا فقط یک عدد یا یک جفت باقی مانده است.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
